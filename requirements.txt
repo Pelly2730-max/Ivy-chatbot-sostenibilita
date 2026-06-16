@@ -1,0 +1,8 @@
+streamlit
+pdfplumber
+langchain
+langchain-text-splitters
+langchain-openai
+langchain-community
+faiss-cpu
+tiktoken
